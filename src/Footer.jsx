@@ -1,5 +1,5 @@
 import build from "../src/assets/Build.png";
-import mail from "../src/assets/icon.png";
+import mail from "../src/assets/Icon.png";
 import phone from "../src/assets/phone.png";
 import insta from "../src/assets/insta.png";
 import you from "../src/assets/you.png";

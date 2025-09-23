@@ -8,6 +8,7 @@ import house6 from "../src/assets/house6.png";
 import bed from "../src/assets/1bedroom.png";
 import bath from "../src/assets/1bath.png";
 import sqr from "../src/assets/squareft.png";
+import arrowdown from "../src/assets/arrowdown.png";
 import viewdetails from "../src/assets/viewdetails.png";
 function Section4(){
 
@@ -130,8 +131,9 @@ return(
 
 </div>
 <div className="justify-center flex mt-10 flex-col">
-    <button className="w-30 italic rounded-lg text-sm font-semibold h-8 bg-white text-green-700 hover:bg-green-700 hover:text-white transition cursor-pointer mx-auto">View More</button>
-    <h1 className="lg:text-7xl md:text-6xl text-2xl italic mx-auto mt-8 font-semibold w-80 md:w-190 lg:w-270 leading-normal text-center">We are a global, Where Dreams Meets Driveways</h1>
+    <img src={arrowdown} alt="" className="w-10 mx-auto" />
+  <a href="#" className="mx-auto mt-3">View More</a>
+    <h1 className="lg:text-6xl  md:text-6xl text-2xl italic mx-auto mt-8 font-semibold w-80 md:w-190 lg:w-270 leading-normal text-center">We are a global, Where Dreams Meets Driveways </h1>
     </div>
 
     </section>

@@ -1,6 +1,7 @@
 import recent1 from "../src/assets/Recent1.png";
 import recent2 from "../src/assets/recent2.png";
 import recent3 from "../src/assets/recent3.png";
+import lr from "../src/assets/l.r.png";
 function Section3(){
 return(
     <section className="left-0 w-full absolute mt-450 lg:mt-420 bg-black h-400 lg:h-200">
@@ -9,8 +10,7 @@ return(
             <div className="flex lg:flex-row flex-col justify-between">
             <h1 className="lg:text-6xl text-4xl font-semibold">Our Recent Project</h1>
             <div className="flex gap-4 mt-6"> 
-               <button className="bg-white text-green-800 w-12 h-12 rounded-full font-semibold"> Prev </button> 
-                <button className="bg-green-800 text-white w-12 h-12 rounded-full font-semibold"> Next</button> 
+              <img src={lr} alt="" />
             </div>
             </div>
 

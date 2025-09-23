@@ -6,13 +6,14 @@ import Section4 from "./Section4"
 import Section5 from "./Section5"
 import Contact from "./Contact"
 import Projects from "./Projects"
+import Section6 from "./Section6"
 import Footer from "./Footer"
 
 
 function App() {
   return (
     <>
-     <Header/>
+    <Header/>
     <Hero/>
      <Section2/>
       <Section3/>
@@ -20,7 +21,9 @@ function App() {
           <Section5/>
            <Contact/>
               <Projects/>
+           <Section6/>
             <Footer/>
+
 
         
      

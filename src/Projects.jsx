@@ -1,4 +1,4 @@
-import pro1 from "../src/assets/Project1.png";
+import pro1 from "../src/assets/Pro12.png";
 import pro2 from "../src/assets/project2.png";
 import pro3 from "../src/assets/project3.png";
 function Projects(){

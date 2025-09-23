@@ -9,8 +9,9 @@ function Contact(){
             <div className="relative z-10 flex lg:flex-row flex-col mt-20 gap-30 justify-center lg:pt-45">
                 <div >
                     <h1 className='text-white italic text-4xl md:text-5xl font-semibold'>About Us</h1>
-                    <p className=' italic text-white lg:w-120 mt-10 md:w-140 md:text-2xl'>Our mission is simple; From residential homes and luxury estates to commercial properties and investment opportunities, we offer a full range of real estate services tailored to meet your unique goals, we're proud of our reputation for excellence, and even more proud of the trust our clients place in us</p>
-                    <p className=' italic text-white mt-10'>Let's move forward together.</p>
+                    <p className=' italic  lg:w-120 mt-10 md:w-140 md:text-lg leading-relaxed text-green-100'>Our mission is simple; From residential homes and luxury estates to commercial properties and investment opportunities, we offer a full range of real estate services tailored to meet your unique goals, we're proud of our reputation for excellence, and even more proud of the trust our clients place in us</p>
+                    <p className=' italic text-green-100 mt-10'>Let's move forward together.</p>
+                      <p className=' italic text-gray-300 mt-10'>Read More</p>
                     
                 </div>
 
@@ -27,7 +28,7 @@ function Contact(){
                            <input type="number" placeholder="Phone Number" className='bg-white text-black w-70 px-5 h-13 md:w-150 lg:w-70' />
                            </div>
 
-                          <textarea name="" id="" className='bg-white text-gray-400 lg:w-147 px-6 h-30 mt-10 pt-7 w-70 md:w-150 lg:w-70'  >Message</textarea>
+                          <textarea name="" id="" className='bg-white text-gray-400 lg:w-147 px-6 h-25 font-semibold mt-10 pt-7 w-70 md:w-150 lg:w-70'  >Message</textarea>
                     </div>
                       <button className="bg-green-700 text-white w-40 h-15  italic text-lg font-semibold mt-4">Submit</button>
                   </form>
